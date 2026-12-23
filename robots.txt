@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gomezparawallapop-cpu.github.io/tpv-lenceria-merceria-corseteria-windows/sitemap.xml
